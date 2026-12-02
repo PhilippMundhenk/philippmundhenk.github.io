@@ -73,6 +73,9 @@ iface enp0s25 inet manual
     post-up /sbin/ethtool -K enp0s25 tso off gso off gro off
 ```
 
+Since the change, the card has not reset once in more than three weeks, compared to up to 28 times a day before.
+The alert described below has stayed quiet ever since its first test.
+
 If the hangs continue, the next known trigger is PCIe power saving, which can be turned off with the kernel parameter `pcie_aspm=off`.
 The last resort is a separate network card.
 
