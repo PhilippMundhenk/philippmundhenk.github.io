@@ -41,11 +41,25 @@ During the lead time the hue walks from 120° (green) to 0° (red) along the edg
 At the departure time the lamp pulses red between 10 % and 100 % brightness until the pulse duration is over.
 Afterwards the lamp goes back to what it was doing before.
 
+The video shows a full cycle on the real lamp.
+The ramp-up at the start and the red pulse at the end run at normal speed, and the colour walk in between is sped up ten times.
+
+<video src="/images/departure-light/departure-cycle.mp4" poster="/images/departure-light/departure-cycle-poster.jpg" width="480" height="610" controls muted loop playsinline preload="metadata" aria-label="Full cycle of the ball lamp: dark, green, through yellow and orange to red, then a red pulse"></video>
+
 When the countdown starts late, for example after a Home Assistant restart, it does not start at green.
 It computes where on the way to red it should be by now and starts there.
 A trigger that fires every minute acts as a safety net for exactly this case.
 
 ![The Departure tab on the Home Assistant dashboard](/images/departure-light/dashboard.png)
+
+## The Effect on Our Mornings
+
+The lamp made it much easier to get our kid ready and out of the house.
+Reminders are no longer needed.
+Instead, a look at the lamp shows how much time is left, and our kid decides when to put on shoes.
+This took some tuning of the lead time until the colours matched how long getting ready really takes.
+It is especially helpful for younger children who cannot read the clock yet.
+A colour is something they can judge on their own.
 
 ## Pausing for Holidays
 
@@ -132,6 +146,7 @@ The package was written together with Claude in a chat over three days.
 Claude wrote the YAML, and I ran each version on the real lamp and reported what it did.
 Most of the Trådfri workarounds came out of that loop: The washed-out fade, the flash of the old colour, the stuttering blink and the lamps that turned on afterwards.
 The timeline picture is drawn from the package's default values.
+The video was recorded on the real lamp.
 The dashboard screenshot comes from a test instance of Home Assistant with a virtual lamp.
 On that instance, a shortened countdown ran through both restore cases before publishing: The lamp off, and the lamp on in warm white.
 
