@@ -44,7 +44,7 @@ Afterwards the lamp goes back to what it was doing before.
 The video shows a full cycle on the real lamp.
 The ramp-up at the start and the red pulse at the end run at normal speed, and the colour walk in between is sped up ten times.
 
-<video src="/images/departure-light/departure-cycle.mp4" poster="/images/departure-light/departure-cycle-poster.jpg" width="480" height="610" controls muted loop playsinline preload="metadata" aria-label="Full cycle of the ball lamp: dark, green, through yellow and orange to red, then a red pulse"></video>
+<video src="/images/departure-light/departure-cycle.mp4" poster="/images/departure-light/departure-cycle-poster.jpg" width="480" height="610" autoplay muted loop playsinline controls preload="auto" aria-label="Full cycle of the ball lamp: dark, green, through yellow and orange to red, then a red pulse"></video>
 
 When the countdown starts late, for example after a Home Assistant restart, it does not start at green.
 It computes where on the way to red it should be by now and starts there.
